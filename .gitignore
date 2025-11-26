@@ -1,0 +1,36 @@
+.DS_Store
+.env
+.python-version
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data directories (keep README placeholders)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/.gitkeep
+
+# Model/checkpoint artifacts
+models/
+
+# Reports generated at runtime
+reports/**/*.html
+reports/**/*.pdf
+
+# VS Code / local tooling
+.vscode/
+.idea/
+
+# macOS metadata
+Icon?
